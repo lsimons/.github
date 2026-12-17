@@ -165,7 +165,7 @@ jobs:
         uses: renovatebot/github-action@0f8f1d776438c9c3eac685549bef128e74fc332d # v48.0.2
         with:
           token: ${{ steps.scoped-token.outputs.token }}
-          renovate-version: 45.5.0
+          renovate-version: 45.25.3
         env:
           LOG_LEVEL: ${{ inputs.log-level }}
           RENOVATE_PLATFORM: github
