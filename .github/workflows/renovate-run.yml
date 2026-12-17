@@ -301,7 +301,7 @@ jobs:
             echo "|---|---|---|"
             awk -F'\t' '{ printf "| %s | %s | %s |\n", $1, $2, $3 }' /tmp/mains.tsv
             echo
-            if cut -f3 /tmp/prs.tsv | grep -qx held; then
+            if cut -f3 /tmp/prs.tsv | grep -x held >/dev/null; then
               echo "held: CI is green, but an update is younger than the minimum release age (\`renovate/stability-days\`). A later run merges it."
               echo
             fi
